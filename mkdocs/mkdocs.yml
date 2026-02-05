@@ -1,0 +1,31 @@
+site_name: Andre Pereira | Backend Developer
+site_url: https://github.com/Frogzinkkj/Portifolio
+repo_url: https://github.com/Frogzinkkj/Portifolio
+repo_name: GitHub
+
+theme:
+  name: material
+  palette: 
+    scheme: slate
+    primary: teal
+    accent: purple
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - admonition
+
+nav:
+  - Home: index.md
+  - Projetos:
+    - 'FiadoPay (Arquitetura)': projects/fiadopay.md
+    - 'BusUcsal (API)': projects/busucsal.md
+    - 'Open Source': projects/opensource.md
+  - Contato: contact.md
