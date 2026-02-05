@@ -27,5 +27,6 @@ nav:
   - Projetos:
     - 'FiadoPay (Arquitetura)': projects/fiadopay.md
     - 'BusUcsal (API)': projects/busucsal.md
+    - 'Gestão de TI (GLPI)': projects/glpi.md
     - 'Open Source': projects/opensource.md
   - Contato: contact.md
