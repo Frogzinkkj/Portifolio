@@ -710,10 +710,14 @@
 <h1 id="fiadopay-core">FiadoPay Core</h1>
 <p>O <strong>FiadoPay</strong> é um motor de processamento de pagamentos focado em robustez e segurança. O objetivo deste projeto foi refatorar um sistema legado para uma arquitetura moderna e escalável.</p>
 <div class="admonition success">
-<p class="admonition-title">Testar Agora (Live Demo)</p>
-<p>A API está rodando na nuvem (Render). Você pode testar os endpoints e ver a documentação interativa pelo Swagger:</p>
-<p>👉 <strong><a href="https://fiadopayrefatorado.onrender.com/swagger-ui.html">Acessar Swagger UI (API Documentation)</a></strong></p>
+  <p class="admonition-title">Testar Agora (Live Demo)</p>
+  <p>
+    A API está rodando na nuvem (Render). Você pode testar os endpoints e ver a documentação interativa pelo Swagger:
+    <br><br>
+    👉 <a href="https://fiadopayrefatorado.onrender.com/swagger-ui.html"><strong>Acessar Swagger UI (API Documentation)</strong></a>
+  </p>
 </div>
+
 <h2 id="arquitetura-e-decisoes-tecnicas">🏗 Arquitetura e Decisões Técnicas</h2>
 <h3 id="1-domain-driven-design-ddd-annotations">1. Domain-Driven Design (DDD) &amp; Annotations</h3>
 <p>Para garantir a segurança das transações, criei anotações personalizadas para validar riscos de fraude diretamente no modelo.</p>
@@ -729,23 +733,23 @@
 <p>Docker (Multi-stage build para imagens leves)</p>
 <p>H2 Database (In-memory para alta performance em testes)</p>
 <p>Clean Architecture (Separação estrita de Domínio e Infraestrutura)</p>
-<p><a href="https://github.com/Frogzinkkj/FiadoPayRefatorado">Confira o código completo no GitHub</a></p>
+<p><a href="https://github.com/Frogzinkkj/FiadoPayRefatorado" class="md-button md-button--primary">Confira o codigo completo no GitHub</a></p>
 <h3 id="4-acesso-ao-banco-de-dados-h2-console">4. Acesso ao Banco de Dados (H2 Console)</h3>
-<p>Para fins de transparência e demonstração técnica, o banco de dados em memória (H2) está exposto publicamente.</p>
-<blockquote>
-<p>[!TIP] "Credenciais para Conexão"</p>
-</blockquote>
-<div class="highlight"><pre><span></span><code>Ao clicar no link abaixo, o console abrirá. **Você deve alterar a JDBC URL** para conectar no banco correto:
+<div class="admonition tip">
+  <p class="admonition-title">Credenciais para Conexão</p>
+  <p>
+    Ao clicar no link abaixo, o console abrirá. <strong>Você deve alterar a JDBC URL</strong> para conectar no banco correto:
+    <ul>
+      <li><strong>Driver Class:</strong> <code>org.h2.Driver</code></li>
+      <li><strong>JDBC URL:</strong> <code>jdbc:h2:mem:fiadopaydb</code></li>
+      <li><strong>User Name:</strong> <code>sa</code></li>
+      <li><strong>Password:</strong> <em>(deixe em branco)</em></li>
+    </ul>
+    <em>Nota: A propriedade web-allow-others foi ativada estritamente para este ambiente de portfólio.</em>
+  </p>
+</div>
 
-* **Driver Class:** `org.h2.Driver`
-* **JDBC URL:** `jdbc:h2:mem:fiadopaydb`
-* **User Name:** `sa`
-* **Password:** *(deixe em branco)*
-
-&gt; *Nota: A propriedade `web-allow-others` foi ativada estritamente para este ambiente de portfólio.*
-</code></pre></div>
-<p><a href="https://fiadopayrefatorado.onrender.com/h2-console">Acessar Banco de Dados (H2 Console)</a></p>
-<hr />
+<p><a href="https://fiadopayrefatorado.onrender.com/h2" class="md-button md-button--primary">Acesse o Banco de Dados(H2)</a></p>
 
 
 
