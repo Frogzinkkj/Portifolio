@@ -73,6 +73,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#contribuicoes-open-source" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -440,6 +445,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open Source
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -457,6 +482,75 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#projeto-javadump" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projeto: JavaDump
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Projeto: JavaDump">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-suporte-a-campos-estaticos-static-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Suporte a Campos Estáticos (Static Fields)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-configuracao-de-campos-privados-private-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Configuração de Campos Privados (Private Fields)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#competencias-demonstradas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Competências Demonstradas
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -514,6 +608,66 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#projeto-javadump" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projeto: JavaDump
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Projeto: JavaDump">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-suporte-a-campos-estaticos-static-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Suporte a Campos Estáticos (Static Fields)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-configuracao-de-campos-privados-private-fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Configuração de Campos Privados (Private Fields)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#competencias-demonstradas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Competências Demonstradas
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -533,9 +687,42 @@
   
 
 
-  <h1>Open Source</h1>
+<h1 id="contribuicoes-open-source">Contribuições Open Source</h1>
+<p>Além de criar meus próprios projetos, eu contribuo ativamente para a comunidade Java. Acredito que ler e melhorar o código de outros desenvolvedores é a melhor forma de elevar a régua técnica.</p>
+<h2 id="projeto-javadump">Projeto: JavaDump</h2>
+<p>O <strong>JavaDump</strong> é uma biblioteca para inspeção de objetos em tempo de execução (similar a um "console.log" superpotente para Java).</p>
+<h3 id="1-suporte-a-campos-estaticos-static-fields">1. Suporte a Campos Estáticos (Static Fields)</h3>
+<p><strong>Status:</strong> <span style="color:green">✅ Merged (Aceito)</span></p>
+<p>Adicionei a funcionalidade que permite aos desenvolvedores inspecionarem campos <code>static</code> de uma classe, algo que não era suportado nativamente pela biblioteca. Isso é crucial para debugar Singletons e constantes globais.</p>
+<div class="admonition quote">
+  <p class="admonition-title">Feedback do Mantenedor (programmerjide)</p>
+  <p>
+    "Great work! This looks solid. [...] The core functionality is there and well-documented. Nice first contribution! 🎉"
+  </p>
+</div>
 
+<p><a href="https://github.com/programmerjide/javadump/pull/48" class="md-button">Ver Pull Request #48</a></p>
+<hr />
+<h3 id="2-configuracao-de-campos-privados-private-fields">2. Configuração de Campos Privados (Private Fields)</h3>
+<p><strong>Status:</strong> <span style="color:green">✅ Merged (Aceito)</span></p>
+<p>Expandiu a biblioteca para permitir o controle granular sobre a visualização de campos <code>private</code>. Utilizei <strong>Java Reflection</strong> para garantir que o acesso fosse seguro e configurável pelo usuário final.</p>
+<div class="admonition quote">
+  <p class="admonition-title">Feedback do Mantenedor</p>
+  <p>
+    "Thanks for your work @Frogzinkkj! 🎉 Merging this now. [...] But this is a solid foundation. Great job! 👍"
+  </p>
+</div>
 
+<p><a href="https://github.com/programmerjide/javadump/pull/52" class="md-button">Ver Pull Request #52</a></p>
+<hr />
+<h2 id="competencias-demonstradas">Competências Demonstradas</h2>
+<p>Essas contribuições provam minha capacidade de:</p>
+<ul>
+<li><strong>Ler código legado:</strong> Entender uma base de código que não fui eu quem escreveu.</li>
+<li><strong>Java Avançado:</strong> Uso de <strong>Reflection API</strong> para manipulação de metadados de classes.</li>
+<li><strong>Git Flow:</strong> Criação de PRs, resolução de conflitos e Code Review.</li>
+<li><strong>Comunicação:</strong> Discussão técnica em inglês com mantenedores internacionais.</li>
+</ul>
 
 
 
