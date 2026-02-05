@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://github.com/Frogzinkkj/Portifolio/</loc>
+         <loc>https://github.com/Frogzinkkj.github.io/Portifolio/</loc>
          <lastmod>2026-02-05</lastmod>
     </url>
     <url>
-         <loc>https://github.com/Frogzinkkj/Portifolio/projects/busucsal/</loc>
+         <loc>https://github.com/Frogzinkkj.github.io/Portifolio/contact/</loc>
          <lastmod>2026-02-05</lastmod>
     </url>
     <url>
-         <loc>https://github.com/Frogzinkkj/Portifolio/projects/fiadopay/</loc>
+         <loc>https://github.com/Frogzinkkj.github.io/Portifolio/projects/busucsal/</loc>
          <lastmod>2026-02-05</lastmod>
     </url>
     <url>
-         <loc>https://github.com/Frogzinkkj/Portifolio/projects/opensource/</loc>
+         <loc>https://github.com/Frogzinkkj.github.io/Portifolio/projects/fiadopay/</loc>
+         <lastmod>2026-02-05</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/Frogzinkkj.github.io/Portifolio/projects/opensource/</loc>
          <lastmod>2026-02-05</lastmod>
     </url>
 </urlset>
